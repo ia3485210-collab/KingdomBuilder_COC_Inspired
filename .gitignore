@@ -1,0 +1,19 @@
+# Godot generated/import cache
+.godot/
+
+# Temporary diagnostic output at project root
+/*.log
+/diag_*.gd
+/inspect_*.gd
+/test_king_anim.gd
+/preview_capture.png
+/idle_pose_check*.png
+/idle_pose_final_check.png
+/map_workbench_desktop_check.png
+/godot_window_preview.png
+
+# Editor/OS temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
